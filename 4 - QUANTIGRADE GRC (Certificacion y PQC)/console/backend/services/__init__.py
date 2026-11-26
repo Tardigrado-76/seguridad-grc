@@ -1,2 +1,0 @@
-# Quantigrade Console Services Package
-

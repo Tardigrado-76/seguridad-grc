@@ -1,2 +1,0 @@
-# Quantigrade Console Config Package
-
